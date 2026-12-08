@@ -8,8 +8,9 @@ before it can run. No Ed25519 key can upgrade a program it governs.
 - Program: `SGJLUQV912tLsttFp4haSvqSEuJjk8qEVXVw1rZpj2x` (Solana mainnet)
 - Program hash: `b3fd7347a39a9f3e7cb7aec7ab2d0d4cfeae106a792c0a227a361b5505c6f1d0`
 - Status: beta, not independently audited.
-- Upgrade authority of this program: currently one wallet
-  (`HiZaqm2ALdAUbejYwn1oBboAVW1MrM6qwp85F5tLq6Yy`). Moving it under a multisig with a timelock is in progress.
+- Upgrade authority of this program: since 2026-12-08, its own multisig (authority PDA
+  `9TWcJmryn7CxHTMnPwJoinLmooXE5E3UxrZU5hTAA2AW`, governance `45PWtQLbbLKhAKhL5emdqxpsuGar9DhB4QWAKvXt3nhD`): 2 of 3 SLH-DSA
+  signatures, then a 48-hour timelock. The QRAFT vault is governed by the same multisig.
 
 ## How it works
 

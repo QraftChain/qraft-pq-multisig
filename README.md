@@ -35,3 +35,9 @@ solana-verify get-executable-hash target/deploy/qraft_pq_gov.so
 Both hashes must be `b3fd7347a39a9f3e7cb7aec7ab2d0d4cfeae106a792c0a227a361b5505c6f1d0`.
 
 This repository contains the on-chain program only. Website, apps and tooling are not part of it.
+
+## License
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+Copyright 2026 QRAFT.
